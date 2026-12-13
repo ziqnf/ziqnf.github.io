@@ -33,7 +33,7 @@
     <!-- Put your CV in the repo as cv.pdf -->
     <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
     <div class="socials">
-      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/ziqnf" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:you@example.com">Email</a>
     </div>
@@ -66,10 +66,9 @@
     <h2>Skills</h2>
     <p class="sub">Tools and technologies I work with.</p>
     <div class="skills">
-      <div class="card"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
-      <div class="card"><h3>Data Engineering</h3><div class="chips"><span class="chip">ETL</span><span class="chip">Pandas</span><span class="chip">Apache Spark</span><span class="chip">Airflow</span><span class="chip">Kafka</span></div></div>
-      <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span></div></div>
-      <div class="card"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Jupyter</span></div></div>
+      <div class="card"><h3>Languages</h3><div class="chips"><span class="chip">C++</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+      <div class="card"><h3>Thinking Skills</h3><div class="chips"><span class="chip">Critical Thinking</span><span class="chip">Creative Thinking</span><span class="chip">Analysis</span><span class="chip">Evaluation</span><span class="chip">Metacognition</span></div></div>
+      <div class="card"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitHub Pages</span></div></div>
     </div>
   </div>
 </section>
@@ -80,58 +79,46 @@
     <p class="sub">Click a tab to filter, or click a card for details.</p>
     <div class="tabs" id="tabs">
       <button class="tab active" data-filter="all">All</button>
-      <button class="tab" data-filter="data">Data Engineering</button>
+      <button class="tab" data-filter="report">Reports</button>
+      <button class="tab" data-filter="video">Video</button>
       <button class="tab" data-filter="web">Web</button>
-      <button class="tab" data-filter="software">Software</button>
     </div>
     <div class="grid" id="grid">
-      <!-- COPY & EDIT a card below. data-cat must be: data, web, or software -->
-      <article class="card project" data-cat="data"
-        data-title="ETL Pipeline Project"
-        data-desc="Describe what the project does, the problem it solves, and what you learned. Mention data sources, how data is cleaned and loaded, and the result."
-        data-tech="Python,Airflow,PostgreSQL"
-        data-repo="https://github.com/YOUR-USERNAME/etl-project"
-        data-demo="">
-        <div class="thumb">🔄</div>
-        <h3>ETL Pipeline Project</h3>
-        <p>Automated pipeline that extracts, cleans, and loads data into a warehouse.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Airflow</span></div>
+      <!-- COPY & EDIT a card below. data-cat must be: report, video, or web -->
+      <article class="card project" data-cat="report"
+        data-title="Industry Talk Report: Creative Thinking"
+        data-desc="A group report on an industry talk by Dr Zahari Othman. It covers critical, creative, mathematical and scientific thinking, Higher-Order Thinking Skills (HOTS), how HOTS applies in Computer Science and Data Engineering, and my personal reflection."
+        data-tech="Critical Thinking,HOTS,Teamwork,Report Writing"
+        data-repo=""
+        data-demo="Creative-Thinking-Report.pdf" data-demo-label="Open Report (PDF)">
+        <div class="thumb">📄</div>
+        <h3>Industry Talk Report: Creative Thinking</h3>
+        <p>Group report on HOTS and creative thinking in Computer Science and Data Engineering.</p>
+        <div class="chips"><span class="chip">HOTS</span><span class="chip">Report</span></div>
       </article>
 
-      <article class="card project" data-cat="data"
-        data-title="Data Dashboard"
-        data-desc="An interactive dashboard that visualises trends from a public dataset. Explain your insights and how you built it."
-        data-tech="Python,Pandas,Plotly"
-        data-repo="https://github.com/YOUR-USERNAME/dashboard"
-        data-demo="https://YOUR-USERNAME.github.io/dashboard">
-        <div class="thumb">📊</div>
-        <h3>Data Dashboard</h3>
-        <p>Interactive visualisation of a public dataset with key insights.</p>
-        <div class="chips"><span class="chip">Pandas</span><span class="chip">Plotly</span></div>
+      <article class="card project" data-cat="video"
+        data-title="Project Video"
+        data-desc="Edit this description: say what the video is about, what your role was, and what you learned making it."
+        data-tech="Video"
+        data-repo=""
+        data-demo="https://youtu.be/CTgfBVZlPh0?si=jnlg1gYMQC4ENagG" data-demo-label="Watch on YouTube">
+        <div class="thumb"><img src="https://img.youtube.com/vi/CTgfBVZlPh0/hqdefault.jpg" alt="Video thumbnail"></div>
+        <h3>Project Video</h3>
+        <p>Click to watch the video on YouTube.</p>
+        <div class="chips"><span class="chip">YouTube</span></div>
       </article>
 
       <article class="card project" data-cat="web"
         data-title="Personal Website"
-        data-desc="This portfolio! Built with plain HTML and CSS, hosted free on GitHub Pages."
-        data-tech="HTML,CSS,JavaScript"
-        data-repo="https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io"
-        data-demo="">
+        data-desc="This portfolio! Built with plain HTML, CSS and a little JavaScript, and hosted free on GitHub Pages."
+        data-tech="HTML,CSS,JavaScript,GitHub Pages"
+        data-repo="https://github.com/ziqnf/ziqnf.github.io" data-repo-label="View Code"
+        data-demo="https://ziqnf.github.io" data-demo-label="Open Site">
         <div class="thumb">🌐</div>
         <h3>Personal Website</h3>
         <p>Responsive portfolio site hosted on GitHub Pages.</p>
         <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span></div>
-      </article>
-
-      <article class="card project" data-cat="software"
-        data-title="C++ Console App"
-        data-desc="A course project written in C++. Describe the features, data structures used, and what you’d improve next."
-        data-tech="C++,OOP,Data Structures"
-        data-repo="https://github.com/YOUR-USERNAME/cpp-app"
-        data-demo="">
-        <div class="thumb">💻</div>
-        <h3>C++ Console App</h3>
-        <p>Object-oriented application built for a university course.</p>
-        <div class="chips"><span class="chip">C++</span><span class="chip">OOP</span></div>
       </article>
     </div>
   </div>
@@ -142,9 +129,8 @@
     <h2>Journey</h2>
     <p class="sub">Education, experience, and achievements.</p>
     <div class="timeline">
-      <div class="item"><small>20XX – Present</small><h3>B.Sc. Computer Science (Data Engineering), UTM</h3><p>Relevant courses: databases, data structures, algorithms, big data. Add your CGPA or Dean’s List here.</p></div>
-      <div class="item"><small>Month 20XX</small><h3>Internship / Part-time role</h3><p>Briefly describe what you did and the impact you made.</p></div>
-      <div class="item"><small>Month 20XX</small><h3>Hackathon / Award / Certification</h3><p>Add competitions, certificates, or club leadership roles.</p></div>
+      <div class="item"><small>20XX – 20XX</small><h3>Foundation in Engineering, UiTM</h3><p>Foundation studies in engineering at Universiti Teknologi MARA (UiTM).</p></div>
+      <div class="item"><small>2026 – Present</small><h3>B.Sc. Computer Science (Data Engineering), UTM</h3><p>Studying Computer Science with a specialisation in Data Engineering at Universiti Teknologi Malaysia (UTM).</p></div>
     </div>
   </div>
 </section>
@@ -155,7 +141,7 @@
     <p>I’m always happy to chat about data, projects, or opportunities. Send me a message!</p>
     <a class="btn primary" href="mailto:you@example.com">Say Hello</a>
     <a class="btn" href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/ziqnf" target="_blank" rel="noopener">GitHub</a>
   </div>
 </section>
 
@@ -206,6 +192,8 @@ document.querySelectorAll('.project').forEach(p => {
     const repo = document.getElementById('m-repo'), demo = document.getElementById('m-demo');
     repo.href = p.dataset.repo; repo.style.display = p.dataset.repo ? '' : 'none';
     demo.href = p.dataset.demo; demo.style.display = p.dataset.demo ? '' : 'none';
+    repo.textContent = p.dataset.repoLabel || 'View Code';
+    demo.textContent = p.dataset.demoLabel || 'Live Demo';
     modal.classList.add('open');
   };
 });
