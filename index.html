@@ -84,22 +84,37 @@
       <button class="tab" data-filter="web">Web</button>
     </div>
     <div class="grid" id="grid">
-      <!-- Each card opens its own screen. data-page must match a <template id="t-..."> below -->
-      <article class="card project" data-cat="report" data-page="creative-thinking">
+      <!-- COPY & EDIT a card below. data-cat must be: report, video, or web -->
+      <article class="card project" data-cat="report"
+        data-title="Industry Talk Report: Creative Thinking"
+        data-desc="A group report on an industry talk by Dr Zahari Othman. It covers critical, creative, mathematical and scientific thinking, Higher-Order Thinking Skills (HOTS), how HOTS applies in Computer Science and Data Engineering, and my personal reflection."
+        data-tech="Critical Thinking,HOTS,Teamwork,Report Writing"
+        data-repo=""
+        data-demo="Creative-Thinking-Report.pdf" data-demo-label="Open Report (PDF)">
         <div class="thumb">📄</div>
         <h3>Industry Talk Report: Creative Thinking</h3>
-        <p>Group report and reflection on HOTS and creative thinking in Computer Science and Data Engineering.</p>
+        <p>Group report on HOTS and creative thinking in Computer Science and Data Engineering.</p>
         <div class="chips"><span class="chip">HOTS</span><span class="chip">Report</span></div>
       </article>
 
-      <article class="card project" data-cat="video" data-page="project-video">
+      <article class="card project" data-cat="video"
+        data-title="Project Video"
+        data-desc="Edit this description: say what the video is about, what your role was, and what you learned making it."
+        data-tech="Video"
+        data-repo=""
+        data-demo="https://youtu.be/CTgfBVZlPh0?si=jnlg1gYMQC4ENagG" data-demo-label="Watch on YouTube">
         <div class="thumb"><img src="https://img.youtube.com/vi/CTgfBVZlPh0/hqdefault.jpg" alt="Video thumbnail"></div>
         <h3>Project Video</h3>
-        <p>Click to watch the video.</p>
+        <p>Click to watch the video on YouTube.</p>
         <div class="chips"><span class="chip">YouTube</span></div>
       </article>
 
-      <article class="card project" data-cat="web" data-page="personal-website">
+      <article class="card project" data-cat="web"
+        data-title="Personal Website"
+        data-desc="This portfolio! Built with plain HTML, CSS and a little JavaScript, and hosted free on GitHub Pages."
+        data-tech="HTML,CSS,JavaScript,GitHub Pages"
+        data-repo="https://github.com/ziqnf/ziqnf.github.io" data-repo-label="View Code"
+        data-demo="https://ziqnf.github.io" data-demo-label="Open Site">
         <div class="thumb">🌐</div>
         <h3>Personal Website</h3>
         <p>Responsive portfolio site hosted on GitHub Pages.</p>
@@ -130,53 +145,18 @@
   </div>
 </section>
 
-<div class="detail" id="detail"></div>
-
 <footer>© <span id="year"></span> Muhammad Haziq Naufal bin Abd Karim. Built with HTML &amp; CSS.</footer>
 
-<!-- PROJECT SCREENS: one template per project, shown full-page when a card is clicked -->
-<template id="t-creative-thinking">
-  <div class="container page">
-    <a class="back" href="#projects">← Back to Projects</a>
-    <span class="tag">Report · Data Engineering Ecosystem (SCST1013)</span>
-    <h1>Industry Talk - Creative Thinking and Higher-Order Thinking Skills (HOTS)</h1>
-    <p>As a part of our Data Engineering Ecosystem (SCST1013) course assignment, our group attended an industry talk about Creative Thinking by Dr. Zahari Othman, Director of the Center for Teaching Thinking and Innovation (CenT-TI).</p>
-    <p>The talk ultimately introduced four type of thinking skills that is important in our field:</p>
-    <ul>
-      <li>Critical Thinking</li>
-      <li>Creative Thinking</li>
-      <li>Mathematical Thinking</li>
-      <li>Scientific Thinking</li>
-    </ul>
-    <p>The talk also covered the topic of Higher-Order Thinking Skills (HOTS) which in itself consist of parts such as analysis, synthesis and evaluation, supported by application and metacognition.</p>
-    <p>Our biggest takeaway is that HOTS is not just about the grades. It actually shapes how far we can go in this field. Moving forward, we as plan to question our data instead of immediately trusting it blindly. We will use mathematics to use how our models work, and keep practising metacognition to learn better in the future.</p>
-    <p>Lastly, I would like to thank Dr. Zahari Othman for all the useful insights, and all of my teammates that have provided great teamwork to ensure the creation of this report!</p>
-    <h2>Full Report</h2>
-    <a class="btn primary" href="Creative-Thinking-Report.pdf" target="_blank" rel="noopener">Open PDF</a>
-    <iframe class="pdf" src="Creative-Thinking-Report.pdf" title="Creative Thinking report (PDF)"></iframe>
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <h3 id="m-title"></h3>
+    <p id="m-desc"></p>
+    <div class="chips" id="m-tech" style="margin-bottom:20px"></div>
+    <a class="btn primary" id="m-repo" target="_blank" rel="noopener">View Code</a>
+    <a class="btn" id="m-demo" target="_blank" rel="noopener">Live Demo</a>
   </div>
-</template>
-
-<template id="t-project-video">
-  <div class="container page">
-    <a class="back" href="#projects">← Back to Projects</a>
-    <span class="tag">Video</span>
-    <h1>Project Video</h1>
-    <p>Edit this: say what the video is about, what your role was, and what you learned making it.</p>
-    <iframe class="video" src="https://www.youtube.com/embed/CTgfBVZlPh0" title="Project video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    <p style="margin-top:16px"><a href="https://youtu.be/CTgfBVZlPh0?si=jnlg1gYMQC4ENagG" target="_blank" rel="noopener">Watch on YouTube</a></p>
-  </div>
-</template>
-
-<template id="t-personal-website">
-  <div class="container page">
-    <a class="back" href="#projects">← Back to Projects</a>
-    <span class="tag">Web</span>
-    <h1>Personal Website</h1>
-    <p>This portfolio! Built with plain HTML, CSS and a little JavaScript, and hosted free on GitHub Pages.</p>
-    <a class="btn primary" href="https://github.com/ziqnf/ziqnf.github.io" target="_blank" rel="noopener">View Code</a>
-  </div>
-</template>
+</div>
 
 <script>
 // Year
@@ -198,31 +178,29 @@ document.querySelectorAll('.tab').forEach(tab => {
   };
 });
 
-// Project screens (each card opens its own full page via the URL hash)
-const detail = document.getElementById('detail');
+// Project detail modal
+const modal = document.getElementById('modal');
 document.querySelectorAll('.project').forEach(p => {
-  p.tabIndex = 0;
-  const go = () => { location.hash = 'project-' + p.dataset.page; };
-  p.onclick = go;
-  p.onkeydown = e => { if (e.key === 'Enter') go(); };
+  p.onclick = () => {
+    document.getElementById('m-title').textContent = p.dataset.title;
+    document.getElementById('m-desc').textContent = p.dataset.desc;
+    const tech = document.getElementById('m-tech');
+    tech.innerHTML = '';
+    p.dataset.tech.split(',').forEach(t => {
+      const s = document.createElement('span'); s.className = 'chip'; s.textContent = t; tech.appendChild(s);
+    });
+    const repo = document.getElementById('m-repo'), demo = document.getElementById('m-demo');
+    repo.href = p.dataset.repo; repo.style.display = p.dataset.repo ? '' : 'none';
+    demo.href = p.dataset.demo; demo.style.display = p.dataset.demo ? '' : 'none';
+    repo.textContent = p.dataset.repoLabel || 'View Code';
+    demo.textContent = p.dataset.demoLabel || 'Live Demo';
+    modal.classList.add('open');
+  };
 });
-function route() {
-  const h = location.hash.slice(1);
-  const t = h.startsWith('project-') && document.getElementById('t-' + h.slice(8));
-  if (t) {
-    detail.innerHTML = '';
-    detail.appendChild(t.content.cloneNode(true));
-    document.body.classList.add('viewing');
-    window.scrollTo(0, 0);
-  } else {
-    const was = document.body.classList.contains('viewing');
-    document.body.classList.remove('viewing');
-    detail.innerHTML = '';
-    if (was) { const el = h && document.getElementById(h); el ? el.scrollIntoView() : window.scrollTo(0, 0); }
-  }
-}
-window.addEventListener('hashchange', route);
-route();
+const closeModal = () => modal.classList.remove('open');
+document.getElementById('close').onclick = closeModal;
+modal.onclick = e => { if (e.target === modal) closeModal(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 </script>
 </body>
 </html>
