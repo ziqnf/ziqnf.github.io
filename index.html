@@ -1,44 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Haziq Naufal | Portfolio</title>
+<meta name="description" content="Portfolio of Muhammad Haziq Naufal bin Abd Karim, Computer Science (Data Engineering) student at UTM.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Muhammad Haziq Naufal Bin Abd Karim</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
+
+<nav>
+  <div class="container">
+    <a class="logo" href="#home">HAZIQ<span>.</span>dev</a>
+    <button id="menu" aria-label="Toggle menu">☰</button>
+    <div class="links" id="links">
       <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</nav>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
-    </section>
+<header class="hero" id="home">
+  <div class="container">
+    <span class="tag">🎓 Open to internships &amp; collaborations</span>
+    <h1>Hi, I’m <span class="grad">Muhammad Haziq Naufal</span> bin Abd Karim</h1>
+    <p>Computer Science (Data Engineering) student at Universiti Teknologi Malaysia (UTM). I enjoy building data pipelines, clean software, and turning raw data into useful insight.</p>
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn" href="#contact">Get in Touch</a>
+    <!-- Put your CV in the repo as cv.pdf -->
+    <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+    <div class="socials">
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:you@example.com">Email</a>
+    </div>
+  </div>
+</header>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
+<section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p class="sub">A little background on who I am.</p>
+    <div class="about">
+      <!-- Replace the initials with: <img src="photo.jpg" alt="Haziq"> -->
+      <div class="photo">MH</div>
+      <div>
+        <p>I’m a Computer Science student specialising in Data Engineering at UTM. I’m interested in how data is collected, moved, stored, and made useful, from databases and ETL pipelines to analytics and machine learning.</p>
+        <p>Outside of class, I like experimenting with side projects, learning new tools, and joining hackathons and tech communities. <em>(Edit this paragraph to add your own story.)</em></p>
+        <div class="facts">
+          <div class="fact"><b>UTM</b><small>University</small></div>
+          <div class="fact"><b>Data Eng.</b><small>Specialisation</small></div>
+          <div class="fact"><b>Year X</b><small>Current year</small></div>
+          <div class="fact"><b>Johor, MY</b><small>Based in</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <p class="sub">Tools and technologies I work with.</p>
+    <div class="skills">
+      <div class="card"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
+      <div class="card"><h3>Data Engineering</h3><div class="chips"><span class="chip">ETL</span><span class="chip">Pandas</span><span class="chip">Apache Spark</span><span class="chip">Airflow</span><span class="chip">Kafka</span></div></div>
+      <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span></div></div>
+      <div class="card"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Jupyter</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <p class="sub">Click a tab to filter, or click a card for details.</p>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="data">Data Engineering</button>
+      <button class="tab" data-filter="web">Web</button>
+      <button class="tab" data-filter="software">Software</button>
+    </div>
+    <div class="grid" id="grid">
+      <!-- COPY & EDIT a card below. data-cat must be: data, web, or software -->
+      <article class="card project" data-cat="data"
+        data-title="ETL Pipeline Project"
+        data-desc="Describe what the project does, the problem it solves, and what you learned. Mention data sources, how data is cleaned and loaded, and the result."
+        data-tech="Python,Airflow,PostgreSQL"
+        data-repo="https://github.com/YOUR-USERNAME/etl-project"
+        data-demo="">
+        <div class="thumb">🔄</div>
+        <h3>ETL Pipeline Project</h3>
+        <p>Automated pipeline that extracts, cleans, and loads data into a warehouse.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Airflow</span></div>
       </article>
-    </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
+      <article class="card project" data-cat="data"
+        data-title="Data Dashboard"
+        data-desc="An interactive dashboard that visualises trends from a public dataset. Explain your insights and how you built it."
+        data-tech="Python,Pandas,Plotly"
+        data-repo="https://github.com/YOUR-USERNAME/dashboard"
+        data-demo="https://YOUR-USERNAME.github.io/dashboard">
+        <div class="thumb">📊</div>
+        <h3>Data Dashboard</h3>
+        <p>Interactive visualisation of a public dataset with key insights.</p>
+        <div class="chips"><span class="chip">Pandas</span><span class="chip">Plotly</span></div>
+      </article>
 
-  <footer><p>© 2026 Your Name</p></footer>
+      <article class="card project" data-cat="web"
+        data-title="Personal Website"
+        data-desc="This portfolio! Built with plain HTML and CSS, hosted free on GitHub Pages."
+        data-tech="HTML,CSS,JavaScript"
+        data-repo="https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io"
+        data-demo="">
+        <div class="thumb">🌐</div>
+        <h3>Personal Website</h3>
+        <p>Responsive portfolio site hosted on GitHub Pages.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span></div>
+      </article>
+
+      <article class="card project" data-cat="software"
+        data-title="C++ Console App"
+        data-desc="A course project written in C++. Describe the features, data structures used, and what you’d improve next."
+        data-tech="C++,OOP,Data Structures"
+        data-repo="https://github.com/YOUR-USERNAME/cpp-app"
+        data-demo="">
+        <div class="thumb">💻</div>
+        <h3>C++ Console App</h3>
+        <p>Object-oriented application built for a university course.</p>
+        <div class="chips"><span class="chip">C++</span><span class="chip">OOP</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="container">
+    <h2>Journey</h2>
+    <p class="sub">Education, experience, and achievements.</p>
+    <div class="timeline">
+      <div class="item"><small>20XX – Present</small><h3>B.Sc. Computer Science (Data Engineering), UTM</h3><p>Relevant courses: databases, data structures, algorithms, big data. Add your CGPA or Dean’s List here.</p></div>
+      <div class="item"><small>Month 20XX</small><h3>Internship / Part-time role</h3><p>Briefly describe what you did and the impact you made.</p></div>
+      <div class="item"><small>Month 20XX</small><h3>Hackathon / Award / Certification</h3><p>Add competitions, certificates, or club leadership roles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Let’s Connect</h2>
+    <p>I’m always happy to chat about data, projects, or opportunities. Send me a message!</p>
+    <a class="btn primary" href="mailto:you@example.com">Say Hello</a>
+    <a class="btn" href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> Muhammad Haziq Naufal bin Abd Karim. Built with HTML &amp; CSS.</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <h3 id="m-title"></h3>
+    <p id="m-desc"></p>
+    <div class="chips" id="m-tech" style="margin-bottom:20px"></div>
+    <a class="btn primary" id="m-repo" target="_blank" rel="noopener">View Code</a>
+    <a class="btn" id="m-demo" target="_blank" rel="noopener">Live Demo</a>
+  </div>
+</div>
+
+<script>
+// Year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile menu
+const links = document.getElementById('links');
+document.getElementById('menu').onclick = () => links.classList.toggle('show');
+links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('show'));
+
+// Theme toggle (remembers choice)
+const root = document.documentElement;
+try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch(e){}
+document.getElementById('theme').onclick = () => {
+  const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch(e){}
+};
+
+// Project filter tabs
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.onclick = () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const f = tab.dataset.filter;
+    document.querySelectorAll('.project').forEach(p =>
+      p.classList.toggle('hide', f !== 'all' && p.dataset.cat !== f));
+  };
+});
+
+// Project detail modal
+const modal = document.getElementById('modal');
+document.querySelectorAll('.project').forEach(p => {
+  p.onclick = () => {
+    document.getElementById('m-title').textContent = p.dataset.title;
+    document.getElementById('m-desc').textContent = p.dataset.desc;
+    const tech = document.getElementById('m-tech');
+    tech.innerHTML = '';
+    p.dataset.tech.split(',').forEach(t => {
+      const s = document.createElement('span'); s.className = 'chip'; s.textContent = t; tech.appendChild(s);
+    });
+    const repo = document.getElementById('m-repo'), demo = document.getElementById('m-demo');
+    repo.href = p.dataset.repo; repo.style.display = p.dataset.repo ? '' : 'none';
+    demo.href = p.dataset.demo; demo.style.display = p.dataset.demo ? '' : 'none';
+    modal.classList.add('open');
+  };
+});
+const closeModal = () => modal.classList.remove('open');
+document.getElementById('close').onclick = closeModal;
+modal.onclick = e => { if (e.target === modal) closeModal(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
 </body>
 </html>
